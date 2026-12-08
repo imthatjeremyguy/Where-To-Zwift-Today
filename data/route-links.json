@@ -1,4 +1,12 @@
 {
+  "1 x 3 Min Lightning Lap": {
+    "url": "https://zwiftinsider.com/route/1-x-3-min-lightning-lap/",
+    "checked": "2026-12-08"
+  },
+  "1 x 4 Min Lightning Lap": {
+    "url": "https://zwiftinsider.com/route/1-x-4-min-lightning-lap/",
+    "checked": "2026-12-08"
+  },
   "11.1 Ocean Blvd": {
     "url": "https://zwiftinsider.com/route/ocean-blvd/",
     "checked": "2026-09-30"
@@ -15,9 +23,21 @@
     "url": "https://zwiftinsider.com/route/2019-worlds-harrogate-circuit/",
     "checked": "2026-09-30"
   },
+  "3 x 3 Min Lightning Laps": {
+    "url": "https://zwiftinsider.com/route/3-x-3-min-lightning-laps/",
+    "checked": "2026-12-08"
+  },
+  "4 x 4 Min Lightning Laps": {
+    "url": "https://zwiftinsider.com/route/4-x-4-min-lightning-laps/",
+    "checked": "2026-12-08"
+  },
   "5K Loop": {
     "url": "https://zwiftinsider.com/route/5k-loop/",
     "checked": "2026-09-30"
+  },
+  "6 x 4 Min Lightning Laps": {
+    "url": "https://zwiftinsider.com/route/6-x-4-min-lightning-laps/",
+    "checked": "2026-12-08"
   },
   "Accelerate to Elevate": {
     "url": "https://zwiftinsider.com/route/accelerate-to-elevate/",
@@ -50,6 +70,10 @@
   "Beach Island Loop Run": {
     "url": "https://zwiftinsider.com/route/beach-island-loop/",
     "checked": "2026-09-30"
+  },
+  "Better Lap Than Never": {
+    "url": "https://zwiftinsider.com/route/better-lap-than-never/",
+    "checked": "2026-12-08"
   },
   "Big Flat 8": {
     "url": "https://zwiftinsider.com/route/big-flat-8/",
@@ -422,6 +446,10 @@
   "Island Hopper": {
     "url": "https://zwiftinsider.com/route/island-hopper/",
     "checked": "2026-09-30"
+  },
+  "Island Interlude": {
+    "url": "https://zwiftinsider.com/route/island-interlude/",
+    "checked": "2026-12-08"
   },
   "Island Outskirts": {
     "url": "https://zwiftinsider.com/route/island-outskirts/",

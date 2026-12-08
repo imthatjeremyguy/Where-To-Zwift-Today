@@ -3736,13 +3736,13 @@
       "leadinAscentMeters": 11.1,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 100,
       "loop": true,
       "publishedOn": "2026-12-07",
       "index": 384,
-      "link": null
+      "link": "https://zwiftinsider.com/route/1-x-3-min-lightning-lap/"
     },
     {
       "id": "568123398",
@@ -3754,13 +3754,13 @@
       "leadinAscentMeters": 18.3,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 100,
       "loop": true,
       "publishedOn": "2026-12-07",
       "index": 379,
-      "link": null
+      "link": "https://zwiftinsider.com/route/1-x-4-min-lightning-lap/"
     },
     {
       "id": "4240327959",
@@ -3790,13 +3790,13 @@
       "leadinAscentMeters": 11.1,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 300,
       "loop": true,
       "publishedOn": "2026-12-07",
       "index": 381,
-      "link": null
+      "link": "https://zwiftinsider.com/route/3-x-3-min-lightning-laps/"
     },
     {
       "id": "2125439468",
@@ -3808,13 +3808,13 @@
       "leadinAscentMeters": 18.3,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 400,
       "loop": true,
       "publishedOn": "2026-12-07",
       "index": 383,
-      "link": null
+      "link": "https://zwiftinsider.com/route/4-x-4-min-lightning-laps/"
     },
     {
       "id": "3819095753",
@@ -3844,13 +3844,13 @@
       "leadinAscentMeters": 18.3,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 600,
       "loop": true,
       "publishedOn": "2026-12-07",
       "index": 382,
-      "link": null
+      "link": "https://zwiftinsider.com/route/6-x-4-min-lightning-laps/"
     },
     {
       "id": "1115260805",
@@ -3916,13 +3916,13 @@
       "leadinAscentMeters": 315.5,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 300,
       "loop": true,
       "publishedOn": "2026-10-20",
       "index": 377,
-      "link": null
+      "link": "https://zwiftinsider.com/route/better-lap-than-never/"
     },
     {
       "id": "1917017591",
@@ -4744,13 +4744,13 @@
       "leadinAscentMeters": 3.2,
       "cycling": true,
       "running": false,
-      "eventOnly": true,
+      "eventOnly": false,
       "levelLocked": false,
       "badgeXp": 985,
       "loop": true,
       "publishedOn": "2026-10-20",
       "index": 375,
-      "link": null
+      "link": "https://zwiftinsider.com/route/island-interlude/"
     },
     {
       "id": "3573087582",
