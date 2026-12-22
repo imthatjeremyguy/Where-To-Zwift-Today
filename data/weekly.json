@@ -84,6 +84,62 @@
         "link": "https://zwiftinsider.com/route/watopias-waistband/",
         "routeId": "1064303857"
       }
+    },
+    {
+      "start": "2027-01-04",
+      "climb": {
+        "name": "Cheddar Gorge",
+        "reward": "250 XP",
+        "link": "https://zwiftinsider.com/portal/cheddar-gorge/"
+      },
+      "route": {
+        "name": "Figure 8",
+        "reward": "500 XP",
+        "link": "https://zwiftinsider.com/route/figure-8/",
+        "routeId": "3382019812"
+      }
+    },
+    {
+      "start": "2027-01-11",
+      "climb": {
+        "name": "Col des Aravis",
+        "reward": "250 XP",
+        "link": "https://zwiftinsider.com/portal/col-des-aravis/"
+      },
+      "route": {
+        "name": "Libby Hill After Party",
+        "reward": "500 XP",
+        "link": "https://zwiftinsider.com/route/libby-hill-after-party/",
+        "routeId": "54700404"
+      }
+    },
+    {
+      "start": "2027-01-18",
+      "climb": {
+        "name": "Cote de Domancy",
+        "reward": "250 XP",
+        "link": "https://zwiftinsider.com/portal/cote-de-domancy/"
+      },
+      "route": {
+        "name": "Country to Coastal",
+        "reward": "500 XP",
+        "link": "https://zwiftinsider.com/route/country-to-coastal/",
+        "routeId": "576953930"
+      }
+    },
+    {
+      "start": "2027-01-25",
+      "climb": {
+        "name": "Cote de Trebiac",
+        "reward": "250 XP",
+        "link": "https://zwiftinsider.com/portal/cote-de-trebiac/"
+      },
+      "route": {
+        "name": "Climber's Gambit",
+        "reward": "750 XP",
+        "link": "https://zwiftinsider.com/route/climbers-gambit/",
+        "routeId": "3023359358"
+      }
     }
   ]
 }
